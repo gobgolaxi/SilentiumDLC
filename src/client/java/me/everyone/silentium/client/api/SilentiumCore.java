@@ -78,15 +78,6 @@ public final class SilentiumCore {
     }
 
     public void initialize() {
-      //  NativeAuthBridge.initialize();
-        heartbeatExecutor.scheduleAtFixedRate(() -> {
-            try {
-           //     NativeAuthBridge.sendHeartbeat();
-           //     NativeAuthBridge.verifyHeartbeat();
-            } catch (Throwable ignored) {
-            }
-        }, 5, 5, TimeUnit.SECONDS);
-
         eventBus.register(moduleManager);
         eventBus.register(notificationManager);
         eventBus.register(fakePlayerManager);

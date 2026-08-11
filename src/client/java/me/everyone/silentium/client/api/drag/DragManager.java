@@ -13,7 +13,6 @@ import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.ChatScreen;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class DragManager {
     private final Map<String, DragValue> values = new LinkedHashMap<>();
     private final Map<String, float[]> pending = new LinkedHashMap<>();
@@ -182,7 +181,6 @@ public final class DragManager {
         file.write(builder.toString());
     }
 
-    @dev.raiska.j2c.NativeAnnotation
     public static final class DragValue {
         private final String id;
         private float x;

@@ -10,7 +10,6 @@ import me.everyone.silentium.client.module.setting.Setting;
  * can be selected at once. The value is the list of currently selected options,
  * kept in the canonical option order.
  */
-@dev.raiska.j2c.NativeAnnotation
 public final class ListSetting extends Setting<List<String>> {
     private final List<String> options;
 

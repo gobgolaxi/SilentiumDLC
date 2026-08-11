@@ -10,7 +10,6 @@ import net.minecraft.sound.SoundEvent;
 import net.minecraft.sound.SoundEvents;
 import net.minecraft.util.Identifier;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class SoundUtils {
     private static float clientVolume = 0.7F;
 

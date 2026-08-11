@@ -8,7 +8,6 @@ import me.everyone.silentium.client.module.setting.Setting;
 import me.everyone.silentium.client.api.theme.Theme;
 import me.everyone.silentium.client.api.theme.ThemeManager;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class ThemeSetting extends Setting<String> {
     public ThemeSetting(String name, String description) {
         this(name, description, () -> true);

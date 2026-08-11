@@ -15,7 +15,6 @@ import net.minecraft.client.gui.screen.ingame.HandledScreen;
 import net.minecraft.client.network.PlayerListEntry;
 import net.minecraft.screen.slot.SlotActionType;
 
-@dev.raiska.j2c.NativeAnnotation
 @ModuleAdd(
     name = "AutoDuel",
     description = "Sends duel requests to random online players and auto-clicks the duel GUI",

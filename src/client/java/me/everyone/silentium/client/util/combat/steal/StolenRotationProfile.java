@@ -3,10 +3,6 @@ package me.everyone.silentium.client.util.combat.steal;
 import java.util.Collections;
 import java.util.List;
 
-/**
- * Metadata + trained network + compact k-NN memory for a saved stolen rotation.
- */
-@dev.raiska.j2c.NativeAnnotation
 public final class StolenRotationProfile {
     /** v5 = full multipoint UV + spin steps + look-hit flag + memory bank. */
     public static final int FORMAT_VERSION = 5;

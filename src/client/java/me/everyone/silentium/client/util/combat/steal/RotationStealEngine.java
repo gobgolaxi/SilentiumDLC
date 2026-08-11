@@ -21,11 +21,6 @@ import net.minecraft.util.math.Box;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.Vec3d;
 
-/**
- * Watches another player's head rotations (on-target + off-target / otvod),
- * trains a small MLP, saves named profiles to disk, and drives Steal aura mode.
- */
-@dev.raiska.j2c.NativeAnnotation
 public final class RotationStealEngine {
     public enum Phase {
         IDLE,

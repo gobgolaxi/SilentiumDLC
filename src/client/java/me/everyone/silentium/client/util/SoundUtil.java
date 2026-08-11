@@ -3,7 +3,6 @@ package me.everyone.silentium.client.util;
 import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.sound.SoundEvent;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class SoundUtil {
     private SoundUtil() {
     }

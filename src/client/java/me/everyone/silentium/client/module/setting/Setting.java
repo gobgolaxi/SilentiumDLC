@@ -7,7 +7,6 @@ import lombok.Getter;
 import me.everyone.silentium.client.api.SilentiumCore;
 import me.everyone.silentium.client.module.Module;
 
-@dev.raiska.j2c.NativeAnnotation
 @Getter
 public abstract class Setting<T> {
     private final String name;

@@ -4,11 +4,6 @@ import net.minecraft.util.math.Box;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.Vec3d;
 
-/**
- * Hitbox UV (0–1) encoding for stolen multipoint aim.
- * Reconstructs the 3D aim point the donor was effectively looking at on a box.
- */
-@dev.raiska.j2c.NativeAnnotation
 public final class HitboxAimMath {
     private HitboxAimMath() {
     }

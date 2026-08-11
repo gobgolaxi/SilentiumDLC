@@ -8,7 +8,6 @@ import me.everyone.silentium.client.api.SilentiumCore;
 import net.minecraft.client.MinecraftClient;
 import org.lwjgl.glfw.GLFW;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class MacroManager {
     private final Map<Integer, String> macros = new LinkedHashMap<>();
 
@@ -84,7 +83,6 @@ public final class MacroManager {
         return true;
     }
 
-    @dev.raiska.j2c.NativeAnnotation
     public record MacroEntry(int bind, String command) {
     }
 }

@@ -5,7 +5,6 @@ import java.util.concurrent.CopyOnWriteArrayList;
 import java.util.function.BooleanSupplier;
 import me.everyone.silentium.client.module.setting.Setting;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class ModeSetting extends Setting<String> {
     private final List<String> modes;
 

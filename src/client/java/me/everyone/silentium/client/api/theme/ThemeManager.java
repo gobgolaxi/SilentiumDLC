@@ -20,7 +20,6 @@ import me.everyone.silentium.client.SilentiumClient;
 import me.everyone.silentium.client.api.storage.StorageFile;
 import me.everyone.silentium.client.api.storage.StoragePaths;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class ThemeManager {
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
     public static final int DEFAULT_MENU_WIDTH = 550;

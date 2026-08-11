@@ -2,7 +2,6 @@ package me.everyone.silentium.client.api.storage;
 
 import java.nio.file.Path;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class StoragePaths {
     private static final String CLIENT_DIRECTORY = "Silentium";
     private static final String CONFIGS_DIRECTORY = "configs";

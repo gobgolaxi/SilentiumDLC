@@ -5,7 +5,6 @@ import java.util.function.Consumer;
 import me.everyone.silentium.client.module.setting.Setting;
 import net.minecraft.util.math.MathHelper;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class NumberSetting extends Setting<Double> {
     private final double min;
     private final double max;

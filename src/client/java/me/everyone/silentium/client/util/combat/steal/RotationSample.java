@@ -2,15 +2,6 @@ package me.everyone.silentium.client.util.combat.steal;
 
 import net.minecraft.util.math.MathHelper;
 
-/**
- * v5 full steal sample:
- * <ul>
- *   <li>labels 0–2: multipoint UVW on the target hitbox (0–1 stored as 2x−1)</li>
- *   <li>labels 3–4: unwrapped yaw/pitch step / {@link #STEP_SCALE}</li>
- *   <li>label 5: 1 if look ray hit the box this frame</li>
- * </ul>
- */
-@dev.raiska.j2c.NativeAnnotation
 public final class RotationSample {
     public static final int FEATURE_COUNT = 20;
     public static final int LABEL_COUNT = 6;

@@ -8,7 +8,6 @@ import net.minecraft.util.math.MathHelper;
  * Range slider with two draggable handles. The value is a {@code double[]} of
  * {@code {low, high}} bounded by {@code min..max} and snapped to {@code increment}.
  */
-@dev.raiska.j2c.NativeAnnotation
 public final class MultiSliderSetting extends Setting<double[]> {
     private final double min;
     private final double max;

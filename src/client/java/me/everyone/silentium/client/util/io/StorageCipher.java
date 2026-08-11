@@ -9,7 +9,6 @@ import javax.crypto.Cipher;
 import javax.crypto.spec.GCMParameterSpec;
 import javax.crypto.spec.SecretKeySpec;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class StorageCipher {
     private static final String FILE_HEADER = "v1";
     private static final int NONCE_LENGTH = 12;

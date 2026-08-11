@@ -2,7 +2,6 @@ package me.everyone.silentium.client.util;
 
 import net.minecraft.util.math.MathHelper;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class AnimationUtil {
     private AnimationUtil() {
     }

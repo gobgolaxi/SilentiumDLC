@@ -3,11 +3,6 @@ package me.everyone.silentium.client.util.combat;
 import me.everyone.silentium.client.api.event.events.MoveInputEvent;
 import net.minecraft.util.math.MathHelper;
 
-/**
- * Shared free movement-correction: remaps WASD so the player still moves in the
- * intended world direction while server-side look is rotated.
- */
-@dev.raiska.j2c.NativeAnnotation
 public final class FreeMovementUtil {
     private FreeMovementUtil() {
     }

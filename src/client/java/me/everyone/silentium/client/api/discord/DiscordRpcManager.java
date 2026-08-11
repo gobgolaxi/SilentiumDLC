@@ -3,7 +3,6 @@ package me.everyone.silentium.client.api.discord;
 import club.minnced.discord.rpc.DiscordEventHandlers;
 import club.minnced.discord.rpc.DiscordRPC;
 import club.minnced.discord.rpc.DiscordRichPresence;
-import dev.raiska.j2c.NativeAuthBridge;
 import java.util.ArrayList;
 import java.util.List;
 import me.everyone.silentium.client.SilentiumClient;
@@ -218,7 +217,7 @@ public final class DiscordRpcManager {
     private String buildDetails(DiscordRpcModule module) {
         List<String> parts = new ArrayList<>();
         if (module.showUsername()) {
-            parts.add("User: " + NativeAuthBridge.getUsername());
+            parts.add("User: ");
         }
         if (parts.isEmpty()) {
             return DEFAULT_DETAILS;
@@ -229,10 +228,10 @@ public final class DiscordRpcManager {
     private String buildState(DiscordRpcModule module) {
         List<String> parts = new ArrayList<>();
         if (module.showUid()) {
-            parts.add("UID: " + NativeAuthBridge.getUid());
+            parts.add("UID: ");
         }
         if (module.showRole()) {
-            parts.add("Role: " + NativeAuthBridge.getRole());
+            parts.add("Role: ");
         }
         if (parts.isEmpty()) {
             return "Silentium";

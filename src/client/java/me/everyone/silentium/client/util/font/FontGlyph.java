@@ -1,6 +1,5 @@
 package me.everyone.silentium.client.util.font;
 
-@dev.raiska.j2c.NativeAnnotation
 public record FontGlyph(
     char character,
     float width,

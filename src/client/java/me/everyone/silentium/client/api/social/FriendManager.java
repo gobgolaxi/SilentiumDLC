@@ -9,7 +9,6 @@ import java.util.Set;
 import me.everyone.silentium.client.api.storage.StorageFile;
 import me.everyone.silentium.client.api.storage.StoragePaths;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class FriendManager {
     private final Set<String> friends = new LinkedHashSet<>();
     private StorageFile file;

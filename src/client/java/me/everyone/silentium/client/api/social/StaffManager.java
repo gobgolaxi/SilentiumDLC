@@ -9,7 +9,6 @@ import java.util.Set;
 import me.everyone.silentium.client.api.storage.StorageFile;
 import me.everyone.silentium.client.api.storage.StoragePaths;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class StaffManager {
     private final Set<String> staff = new LinkedHashSet<>();
     private StorageFile file;

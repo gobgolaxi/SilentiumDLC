@@ -3,7 +3,6 @@ package me.everyone.silentium.client.module.setting.impl;
 import java.util.function.BooleanSupplier;
 import me.everyone.silentium.client.module.setting.Setting;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class StringSetting extends Setting<String> {
     public StringSetting(String name, String description, String defaultValue) {
         super(name, description, defaultValue);

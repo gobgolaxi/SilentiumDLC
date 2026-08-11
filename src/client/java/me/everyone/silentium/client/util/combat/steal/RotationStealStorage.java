@@ -15,10 +15,6 @@ import java.util.List;
 import java.util.Locale;
 import java.util.stream.Stream;
 
-/**
- * Saves / loads stolen rotation MLP profiles under {@code Silentium/steal-rotations/}.
- */
-@dev.raiska.j2c.NativeAnnotation
 public final class RotationStealStorage {
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
     private static final String EXT = ".srot.json";

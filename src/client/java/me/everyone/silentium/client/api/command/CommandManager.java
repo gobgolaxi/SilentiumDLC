@@ -38,7 +38,6 @@ import net.minecraft.text.TextColor;
 import net.minecraft.util.Identifier;
 import org.lwjgl.glfw.GLFW;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class CommandManager {
     public static final String PREFIX = ".";
 
@@ -1138,7 +1137,7 @@ public final class CommandManager {
         return r << 16 | g << 8 | b;
     }
 
-    @dev.raiska.j2c.NativeAnnotation
+
     private record ClientCommand(
         List<String> names,
         String usage,
@@ -1173,7 +1172,7 @@ public final class CommandManager {
         List<String> complete(CommandContext context, int argIndex, String currentArg);
     }
 
-    @dev.raiska.j2c.NativeAnnotation
+
     public static final class CommandContext {
         private final String[] args;
 

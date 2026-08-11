@@ -44,7 +44,6 @@ import me.everyone.silentium.client.util.SoundUtils;
 import me.everyone.silentium.client.util.io.StorageCipher;
 import net.minecraft.client.MinecraftClient;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class ConfigManager {
     private static final int CONFIG_VERSION = 2;
     private static final String DEFAULT_CONFIG = "default";
@@ -704,7 +703,6 @@ public final class ConfigManager {
         return object.has(key) ? object.get(key).getAsInt() : fallback;
     }
 
-    @dev.raiska.j2c.NativeAnnotation
     private static final class ConfigSnapshot {
         private int version;
         private String name;
@@ -725,7 +723,6 @@ public final class ConfigManager {
         private Float guiScroll;
     }
 
-    @dev.raiska.j2c.NativeAnnotation
     private static final class ModuleState {
         private String name;
         private Boolean enabled;

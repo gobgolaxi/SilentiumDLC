@@ -2,7 +2,6 @@ package me.everyone.silentium.client.util.input;
 
 import org.lwjgl.glfw.GLFW;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class BindCodes {
     public static final int MOUSE_LEFT = -100;
     public static final int MOUSE_RIGHT = -101;

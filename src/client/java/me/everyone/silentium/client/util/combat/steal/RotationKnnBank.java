@@ -3,11 +3,6 @@ package me.everyone.silentium.client.util.combat.steal;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Case-based memory of stolen frames. At inference time we blend the MLP with
- * the K nearest real samples so output stays close to motions the donor actually did.
- */
-@dev.raiska.j2c.NativeAnnotation
 public final class RotationKnnBank {
     private static final int MAX_BANK = 1200;
     private static final int K = 12;

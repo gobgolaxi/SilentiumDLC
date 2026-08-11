@@ -8,7 +8,6 @@ import java.util.List;
 import java.util.Map;
 
 import me.everyone.silentium.client.SilentiumClient;
-import dev.raiska.j2c.NativeAuthBridge;
 import me.everyone.silentium.client.api.config.ConfigManager;
 import me.everyone.silentium.client.api.drag.DragManager;
 import me.everyone.silentium.client.api.SilentiumCore;
@@ -552,8 +551,8 @@ public static void setPendingCategory(String cat) { pendingCategory = cat; }
             float uw = iconSmall.getWidth(Icons.USER);
             iconSmall.draw(context, Icons.USER, avCx - uw * 0.5F, avCy - 5.5F, fade(0xFFFFFFFF, a));
         }
-        label.draw(context, NativeAuthBridge.getUsername(), avCx + avR + 10.0F, avCy - 12.0F, fade(cText, a));
-        group.draw(context, NativeAuthBridge.getRole(), avCx + avR + 10.0F, avCy + 1.0F, fade(cTextSub, a));
+        label.draw(context, "GOD", avCx + avR + 10.0F, avCy - 12.0F, fade(cText, a));
+        group.draw(context, "GOD", avCx + avR + 10.0F, avCy + 1.0F, fade(cTextSub, a));
     }
 
     private void drawHeader(DrawContext context, float wx, float wy, int mouseX, int mouseY, float a) {

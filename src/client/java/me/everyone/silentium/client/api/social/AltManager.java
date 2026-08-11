@@ -14,7 +14,6 @@ import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.session.Session;
 import net.minecraft.util.Uuids;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class AltManager {
     private final Set<String> alts = new LinkedHashSet<>();
     private final Set<String> pinnedAlts = new LinkedHashSet<>();

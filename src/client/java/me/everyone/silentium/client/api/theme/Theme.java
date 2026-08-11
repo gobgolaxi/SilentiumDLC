@@ -2,7 +2,6 @@ package me.everyone.silentium.client.api.theme;
 
 import net.minecraft.util.math.MathHelper;
 
-@dev.raiska.j2c.NativeAnnotation
 public record Theme(
     String name,
     int panelTopLeft,

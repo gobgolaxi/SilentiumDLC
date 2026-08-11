@@ -3,7 +3,6 @@ package me.everyone.silentium.client.util.input;
 import net.minecraft.client.MinecraftClient;
 import org.lwjgl.glfw.GLFW;
 
-@dev.raiska.j2c.NativeAnnotation
 public final class BindUtil {
     private BindUtil() {
     }

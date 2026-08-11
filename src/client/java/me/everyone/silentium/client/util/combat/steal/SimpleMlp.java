@@ -3,11 +3,6 @@ package me.everyone.silentium.client.util.combat.steal;
 import java.util.Arrays;
 import java.util.concurrent.ThreadLocalRandom;
 
-/**
- * Tiny fully-connected MLP with ReLU hidden layers, trained with Adam.
- * Weights can be exported/imported for stolen-rotation profiles on disk.
- */
-@dev.raiska.j2c.NativeAnnotation
 public final class SimpleMlp {
     private final int inputSize;
     private final int outputSize;
