@@ -6,7 +6,7 @@
   "description": "Silentium client",
   "authors": [],
   "contact": {},
-  "license": "All-Rights-Reserved",
+  "license": "MIT",
   "accessWidener": "silentium.accesswidener",
   "environment": "*",
   "entrypoints": {

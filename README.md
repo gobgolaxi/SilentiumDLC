@@ -6,7 +6,7 @@
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.4-62B47A?logo=minecraft&logoColor=white)
 ![Fabric](https://img.shields.io/badge/Fabric-Loader%200.16.10-DBB69B?logo=fabric&logoColor=white)
-![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
 </div>
 
@@ -49,5 +49,5 @@ src/
 
 ## Лицензия
 
-Все права защищены. Использование, копирование и распространение без явного
-разрешения автора запрещено.
+Проект распространяется под лицензией [MIT](LICENSE) — код можно свободно
+скачивать, изменять и распространять, в том числе в собственных сборках.
