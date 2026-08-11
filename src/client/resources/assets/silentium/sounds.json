@@ -1,0 +1,62 @@
+{
+  "creppy/menuopen": {
+    "sounds": [
+      "silentium:creppy/menuopen"
+    ]
+  },
+  "creppy/menuclose": {
+    "sounds": [
+      "silentium:creppy/menuclose"
+    ]
+  },
+  "creppy/moduleon": {
+    "sounds": [
+      "silentium:creppy/moduleon"
+    ]
+  },
+  "creppy/moduleoff": {
+    "sounds": [
+      "silentium:creppy/moduleoff"
+    ]
+  },
+  "creppy/cfgsave": {
+    "sounds": [
+      "silentium:creppy/cfgsave"
+    ]
+  },
+  "creppy/cfgdelete": {
+    "sounds": [
+      "silentium:creppy/cfgdelete"
+    ]
+  },
+  "normal/menuopen": {
+    "sounds": [
+      "silentium:normal/menuopen"
+    ]
+  },
+  "normal/menuclose": {
+    "sounds": [
+      "silentium:normal/menuclose"
+    ]
+  },
+  "normal/moduleon": {
+    "sounds": [
+      "silentium:normal/moduleon"
+    ]
+  },
+  "normal/moduleoff": {
+    "sounds": [
+      "silentium:normal/moduleoff"
+    ]
+  },
+  "normal/cfgsave": {
+    "sounds": [
+      "silentium:normal/cfgsave"
+    ]
+  },
+  "normal/cfgdelete": {
+    "sounds": [
+      "silentium:normal/cfgdelete"
+    ]
+  }
+}

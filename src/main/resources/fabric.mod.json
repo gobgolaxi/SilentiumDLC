@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "silentium",
+  "version": "${version}",
+  "name": "Silentium",
+  "description": "Silentium client",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "accessWidener": "silentium.accesswidener",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "me.everyone.silentium.Silentium"
+    ],
+    "client": [
+      "me.everyone.silentium.client.SilentiumClient"
+    ],
+    "fabric-datagen": [
+      "me.everyone.silentium.client.SilentiumDataGenerator"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "silentium.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

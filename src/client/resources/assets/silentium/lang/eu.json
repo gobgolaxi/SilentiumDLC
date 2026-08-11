@@ -1,0 +1,738 @@
+{
+  "category": {
+    "combat": "Combat",
+    "movement": "Movement",
+    "player": "Player",
+    "visuals": "Visuals",
+    "theme": "Theme",
+    "misc": "Misc"
+  },
+  "clickgui": {
+    "configs": "Configs",
+    "active": "active: %s",
+    "module_settings": "module settings",
+    "theme": "Theme",
+    "theme_sub": "palette and style",
+    "themes": "Themes",
+    "colors": "Colors",
+    "style": "Style",
+    "new": "New",
+    "reset": "Reset",
+    "delete": "Delete",
+    "save": "save",
+    "load": "load",
+    "create": "new",
+    "del": "del",
+    "bind_hint": "Press a key to bind  (Esc = none)",
+    "keybind": "Keybind",
+    "lang_eu": "EU",
+    "lang_ru": "RU",
+    "menu_w": "Menu W",
+    "menu_h": "Menu H",
+    "search": "Search..."
+  },
+  "hud": {
+    "keybinds": "Keybinds",
+    "keybinds_empty": "No binds",
+    "cooldowns": "Cooldowns",
+    "cooldowns_empty": "No cooldowns",
+    "stafflist": "StaffList",
+    "stafflist_empty": "No staff online",
+    "potions": "Potions",
+    "potions_empty": "No potions",
+    "armor": "Armor",
+    "armor_empty": "No armor",
+    "watermark_title": "silentiumdlc.space",
+    "watermark_sub": "%s fps  ·  %s bps",
+    "coordinates": "XYZ: %.1f  %.1f  %.1f",
+    "target": "Target",
+    "arraylist": "ArrayList",
+    "settings": {
+      "target": {
+        "head_pulse": "Head pulse",
+        "hit_effects": "Hit effects",
+        "pulse_head": "Pulse head",
+        "particles": "Particles"
+      },
+      "watermark": {
+        "show_fps": "Show FPS",
+        "show_bps": "Show BPS"
+      }
+    }
+  },
+  "common": {
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "on": "On",
+    "off": "Off",
+    "module": "Module"
+  },
+  "module": {
+    "AimAssist": {
+      "name": "AimAssist",
+      "Fov": "Fov",
+      "ActivationBind": "ActivationBind",
+      "Speed": "Speed"
+    },
+    "AirStuck": {
+      "name": "AirStuck"
+    },
+    "Ambience": {
+      "name": "Ambience",
+      "CustomTime": "CustomTime",
+      "Time": "Time",
+      "CustomFog": "CustomFog",
+      "FogStart": "FogStart",
+      "FogEnd": "FogEnd",
+      "CustomSaturation": "CustomSaturation",
+      "Saturation": "Saturation"
+    },
+    "Animations": {
+      "name": "Animations",
+      "Targets": "Targets"
+    },
+    "AntiBot": {
+      "name": "AntiBot",
+      "Mode": "Mode"
+    },
+    "Arrows": {
+      "name": "Arrows",
+      "Size": "Size",
+      "Distance": "Distance",
+      "InvDistance": "InvDistance",
+      "ChestDistance": "ChestDistance",
+      "Pulse": "Pulse"
+    },
+    "AspectRatio": {
+      "name": "AspectRatio",
+      "AspectRatio": "AspectRatio"
+    },
+    "AutoDuel": {
+      "name": "AutoDuel",
+      "Frequency": "Frequency",
+      "GUI Timeout": "GUI Timeout",
+      "Click Delay": "Click Delay",
+      "First Slot": "First Slot",
+      "Second Slot": "Second Slot",
+      "Command": "Command"
+    },
+    "AutoExplotion": {
+      "name": "AutoExplotion",
+      "MovementCorrection": "MovementCorrection",
+      "SilentRotation": "SilentRotation",
+      "AutoBreak": "AutoBreak",
+      "SwitchBack": "SwitchBack",
+      "OnlyOffhand": "OnlyOffhand",
+      "PlaceDelay": "PlaceDelay",
+      "BreakDelay": "BreakDelay",
+      "RotationSpeed": "RotationSpeed",
+      "SprintResetTicks": "SprintResetTicks",
+      "Range": "Range"
+    },
+    "AutoSprint": {
+      "name": "AutoSprint"
+    },
+    "AutoTool": {
+      "name": "AutoTool",
+      "OnlyBreaking": "OnlyBreaking"
+    },
+    "AutoTotem": {
+      "name": "AutoTotem",
+      "Health": "Health",
+      "Check Crystal": "Check Crystal",
+      "Crystal Range": "Crystal Range",
+      "Check Fall": "Check Fall",
+      "Fall Distance": "Fall Distance",
+      "Swap Back": "Swap Back",
+      "Swap Back Delay": "Swap Back Delay",
+      "Count Totem": "Count Totem",
+      "Hold Ticks": "Hold Ticks",
+      "Clear Ticks": "Clear Ticks"
+    },
+    "BoatFly": {
+      "name": "BoatFly",
+      "HorizontalSpeed": "Horizontal Speed",
+      "VerticalSpeed": "Vertical Speed",
+      "Hover": "Hover"
+    },
+    "BlockESP": {
+      "name": "Block ESP",
+      "Range": "Range",
+      "Color": "Color",
+      "TrackedBlocks": "Tracked Blocks"
+    },
+    "ChestStealer": {
+      "name": "ChestStealer",
+      "Delay": "Delay",
+      "AutoClose": "AutoClose"
+    },
+    "ClickGui": {
+      "name": "ClickGui",
+      "Mode": "Mode",
+      "EnableSounds": "EnableSounds",
+      "Volume": "Volume",
+      "Sounds": "Sounds"
+    },
+    "Criticals": {
+      "name": "Criticals",
+      "Mode": "Mode"
+    },
+    "CustomFOV": {
+      "name": "CustomFOV",
+      "Fov": "Fov"
+    },
+    "CustomSky": {
+      "name": "CustomSky",
+      "Mode": "Mode",
+      "Speed": "Speed",
+      "Scale": "Scale",
+      "Intensity": "Intensity",
+      "Alpha": "Alpha",
+      "Red": "Red",
+      "Green": "Green",
+      "Blue": "Blue"
+    },
+    "DiscordRpc": {
+      "name": "DiscordRpc",
+      "ShowUsername": "ShowUsername",
+      "ShowUid": "ShowUid",
+      "ShowRole": "ShowRole"
+    },
+    "ElytraBoost": {
+      "name": "ElytraBoost",
+      "Speed": "Speed",
+      "StartDelay": "StartDelay"
+    },
+    "ElytraBooster": {
+      "name": "ElytraBooster",
+      "Mode": "Mode",
+      "SpeedByAngle": "SpeedByAngle",
+      "SpeedXZ": "SpeedXZ",
+      "SpeedY": "SpeedY"
+    },
+    "ElytraFly": {
+      "name": "ElytraFly",
+      "HorizontalSpeed": "Horizontal Speed",
+      "VerticalSpeed": "Vertical Speed",
+      "AutoStart": "Auto Start",
+      "StopOnGround": "Stop On Ground"
+    },
+    "ElytraHelper": {
+      "name": "ElytraHelper",
+      "SwapBind": "SwapBind",
+      "FireworkBind": "FireworkBind",
+      "SwapDelay": "SwapDelay",
+      "FireworkDelay": "FireworkDelay",
+      "AutoFirework": "AutoFirework",
+      "AutoFireworkSeconds": "AutoFireworkSeconds",
+      "SecondHand": "SecondHand",
+      "InventoryFirework": "InventoryFirework",
+      "Avoid Selected Slot": "Avoid Selected Slot",
+      "AutoGlide": "AutoGlide",
+      "NoMoveDuringActions": "NoMoveDuringActions",
+      "NotifyMissing": "NotifyMissing",
+      "OvershootBrake": "OvershootBrake",
+      "BrakeStrength": "BrakeStrength",
+      "BrakeTicks": "BrakeTicks"
+    },
+    "ElytraMotion": {
+      "name": "ElytraMotion",
+      "AttackDistance": "AttackDistance",
+      "FireworkDelay": "FireworkDelay",
+      "AutoUseFirework": "AutoUseFirework"
+    },
+    "ElytraPredict": {
+      "name": "ElytraPredict",
+      "Chase": "Chase",
+      "Mode": "Mode",
+      "Strength": "Strength",
+      "PredictTicks": "PredictTicks",
+      "Overtake": "Overtake",
+      "VisualReverse": "VisualReverse",
+      "3DBox": "3DBox"
+    },
+    "FastUse": {
+      "name": "FastUse",
+      "OnlyUsing": "OnlyUsing"
+    },
+    "Fly": {
+      "name": "Fly",
+      "Mode": "Mode",
+      "HorizontalSpeed": "HorizontalSpeed",
+      "VerticalSpeed": "VerticalSpeed",
+      "AntiKick": "AntiKick",
+      "AntiKickDelay": "AntiKickDelay"
+    },
+    "Fullbright": {
+      "name": "Fullbright",
+      "Mode": "Mode",
+      "Gamma": "Gamma",
+      "Radius": "Radius",
+      "Intensity": "Intensity"
+    },
+    "HandsShader": {
+      "name": "HandsShader",
+      "Mode": "Mode",
+      "Speed": "Speed",
+      "Scale": "Scale",
+      "Outline": "Outline",
+      "Fill": "Fill",
+      "Alpha": "Alpha",
+      "Depth": "Depth",
+      "Persistence": "Persistence"
+    },
+    "Hitbox": {
+      "name": "Hitbox",
+      "Size": "Size"
+    },
+    "HitColor": {
+      "name": "HitColor",
+      "Intensity": "Intensity"
+    },
+    "Hud": {
+      "name": "Hud",
+      "Target": "Target",
+      "HudScale": "HudScale",
+      "Elements": "Elements"
+    },
+    "InventoryMove": {
+      "name": "InventoryMove",
+      "Jump": "Jump",
+      "Sneak": "Sneak",
+      "StopWhileDragging": "StopWhileDragging"
+    },
+    "ItemESP": {
+      "name": "ItemESP",
+      "Range": "Range",
+      "TextSize": "TextSize",
+      "Elements": "Elements"
+    },
+    "ItemReplacer": {
+      "name": "ItemReplacer",
+      "Self Only": "Self Only",
+      "Weapon": "Weapon"
+    },
+    "ItemScroller": {
+      "name": "ItemScroller",
+      "Delay": "Delay"
+    },
+    "KillAura": {
+      "name": "KillAura",
+      "Targets": "Targets",
+      "RotationMode": "RotationMode",
+      "MovementCorrection": "MovementCorrection",
+      "TargetSort": "TargetSort",
+      "CritMode": "CritMode",
+      "Options": "Options",
+      "Range": "Range",
+      "AimRange": "AimRange",
+      "ShakePower": "ShakePower",
+      "SpookyJumpRandomness": "SpookyJumpRandomness",
+      "SpookySpeed": "SpookySpeed",
+      "Sloth2Speed": "Sloth2Speed",
+      "Sloth2AimSpeed": "Sloth2AimSpeed",
+      "Sloth2TrackDelay": "Sloth2TrackDelay",
+      "Sloth2ParkYaw": "Sloth2ParkYaw",
+      "Sloth2ParkPitch": "Sloth2ParkPitch",
+      "Sloth2ReturnSpeed": "Sloth2ReturnSpeed",
+      "Sloth2AdaptiveLag": "Sloth2AdaptiveLag",
+      "Sloth2Drift": "Sloth2Drift",
+      "Sloth2Reaction": "Sloth2Reaction",
+      "Sloth2Multipoint": "Sloth2Multipoint",
+      "Sloth2FeintPitch": "Sloth2FeintPitch",
+      "Sloth2FeintChance": "Sloth2FeintChance",
+      "FallDistance": "FallDistance"
+    },
+    "LongJump": {
+      "name": "LongJump",
+      "Mode": "Mode",
+      "MatrixNew Bypass": "MatrixNew Bypass",
+      "Matrix Speed": "Matrix Speed",
+      "Matrix Ticks": "Matrix Ticks",
+      "Matrix Flags": "Matrix Flags",
+      "MatrixNew Speed": "MatrixNew Speed"
+    },
+    "MaceDamage": {
+      "name": "MaceDamage",
+      "FallHeight": "Fall Height",
+      "Steps": "Steps",
+      "OnlyMace": "Only Mace",
+      "RequireAir": "Require Air",
+      "StepSize": "Step Size",
+      "ClampCeiling": "Clamp Ceiling"
+    },
+    "MiddleClickFriends": {
+      "name": "MiddleClickFriends"
+    },
+    "MiddleClickPearl": {
+      "name": "MiddleClickPearl",
+      "InventorySwap": "InventorySwap",
+      "NotifyMissing": "NotifyMissing"
+    },
+    "NameProtect": {
+      "name": "NameProtect"
+    },
+    "NameTags": {
+      "name": "NameTags",
+      "Elements": "Elements",
+      "TextSize": "TextSize"
+    },
+    "NoFriendDamage": {
+      "name": "NoFriendDamage"
+    },
+    "NoJumpDelay": {
+      "name": "NoJumpDelay"
+    },
+    "NoPush": {
+      "name": "NoPush",
+      "Modes": "Modes"
+    },
+    "NoRender": {
+      "name": "NoRender",
+      "Options": "Options"
+    },
+    "NoSlow": {
+      "name": "NoSlow",
+      "Mode": "Mode"
+    },
+    "NoWeb": {
+      "name": "NoWeb"
+    },
+    "Notifications": {
+      "name": "Notifications",
+      "ModuleToggles": "ModuleToggles",
+      "RenderInWatermark": "RenderInWatermark",
+      "MaxVisible": "MaxVisible",
+      "Duration": "Duration"
+    },
+    "Nuker": {
+      "name": "Nuker",
+      "Range": "Range",
+      "Delay": "Delay",
+      "Rotate": "Rotate",
+      "TrackedBlocks": "TrackedBlocks"
+    },
+    "Optimization": {
+      "name": "Optimization",
+      "Quality": "Quality",
+      "Features": "Features",
+      "FastBlur": "Fast Blur",
+      "SimpleGlass": "Simple Glass",
+      "LimitParticles": "Limit Particles",
+      "FastEsp": "Fast ESP",
+      "FastPredictions": "Fast Predictions",
+      "FastBlockEsp": "Fast Block ESP"
+    },
+    "Particles": {
+      "name": "Particles",
+      "Types": "Types",
+      "Triggers": "Triggers",
+      "RandomColor": "RandomColor",
+      "Count": "Count",
+      "Speed": "Speed",
+      "Size": "Size",
+      "Lifetime": "Lifetime",
+      "Gravity": "Gravity",
+      "WorldRadius": "WorldRadius",
+      "WorldRate": "WorldRate",
+      "WorldCap": "WorldCap",
+      "GlowEffect": "GlowEffect"
+    },
+    "PearlPredictor": {
+      "name": "PearlPredictor",
+      "ThroughWalls": "ThroughWalls",
+      "HitMarker": "HitMarker",
+      "MaxPoints": "MaxPoints",
+      "LineWidth": "LineWidth",
+      "MarkerSize": "MarkerSize",
+      "Alpha": "Alpha"
+    },
+    "Predictions": {
+      "name": "Predictions",
+      "Projectiles": "Projectiles",
+      "ThroughWalls": "ThroughWalls",
+      "MaxPoints": "MaxPoints",
+      "LineWidth": "LineWidth",
+      "MarkerSize": "MarkerSize",
+      "Alpha": "Alpha"
+    },
+    "Scaffold": {
+      "name": "Scaffold",
+      "Place Delay": "Place Delay",
+      "Stay Y": "Stay Y",
+      "Safe Walk": "Safe Walk",
+      "NoSprint": "NoSprint",
+      "Tower": "Tower",
+      "Silent Rotation": "Silent Rotation",
+      "Visualize": "Visualize",
+      "Visual Color": "Visual Color",
+      "Fade Duration": "Fade Duration",
+      "Show Counter": "Show Counter"
+    },
+    "SeeInvisibles": {
+      "name": "SeeInvisibles",
+      "Alpha": "Alpha"
+    },
+    "ServerHelper": {
+      "name": "ServerHelper",
+      "Mode": "Mode",
+      "NoMoveWhenUse": "NoMoveWhenUse",
+      "ExplosiveThing": "ExplosiveThing",
+      "Trap": "Trap",
+      "Stun": "Stun",
+      "Snowball": "Snowball",
+      "ExplosiveTrap": "ExplosiveTrap",
+      "Layer": "Layer",
+      "Disorientation": "Disorientation",
+      "Yavka": "Yavka",
+      "DivineAura": "DivineAura"
+    },
+    "Speed": {
+      "name": "Speed",
+      "TakeoffLift": "TakeoffLift",
+      "TimerBypass": "TimerBypass",
+      "TimerRatio": "TimerRatio",
+      "TimerTicks": "TimerTicks"
+    },
+    "Traces": {
+      "name": "Traces",
+      "Range": "Range"
+    },
+    "SwingAnimations": {
+      "name": "SwingAnimations",
+      "Mode": "Mode",
+      "Power": "Power",
+      "Angle": "Angle"
+    },
+    "TargetESP": {
+      "name": "TargetESP",
+      "Style": "Style",
+      "DushiSpeed": "DushiSpeed"
+    },
+    "TriggerBot": {
+      "name": "TriggerBot",
+      "Targets": "Targets",
+      "Range": "Range",
+      "OnlyCrits": "OnlyCrits",
+      "IgnoreUsingItem": "IgnoreUsingItem",
+      "WeaponOnly": "WeaponOnly"
+    },
+    "Velocity": {
+      "name": "Velocity",
+      "Horizontal": "Horizontal",
+      "Vertical": "Vertical"
+    },
+    "ViewModel": {
+      "name": "ViewModel",
+      "LeftPosX": "LeftPosX",
+      "RightPosX": "RightPosX",
+      "PosY": "PosY",
+      "PosZ": "PosZ",
+      "Scale": "Scale",
+      "HandsFov": "HandsFov",
+      "HandsFovValue": "HandsFovValue"
+    }
+  },
+  "setting": {
+    "3DBox": "3DBox",
+    "ActivationBind": "ActivationBind",
+    "AimRange": "AimRange",
+    "Alpha": "Alpha",
+    "Angle": "Angle",
+    "AntiKick": "AntiKick",
+    "AntiKickDelay": "AntiKickDelay",
+    "AspectRatio": "AspectRatio",
+    "AttackDistance": "AttackDistance",
+    "AutoBreak": "AutoBreak",
+    "AutoClose": "AutoClose",
+    "AutoFirework": "AutoFirework",
+    "AutoFireworkSeconds": "AutoFireworkSeconds",
+    "AutoGlide": "AutoGlide",
+    "AutoUseFirework": "AutoUseFirework",
+    "Avoid Selected Slot": "Avoid Selected Slot",
+    "Blue": "Blue",
+    "BrakeStrength": "BrakeStrength",
+    "BrakeTicks": "BrakeTicks",
+    "BreakDelay": "BreakDelay",
+    "Chase": "Chase",
+    "Check Crystal": "Check Crystal",
+    "Check Fall": "Check Fall",
+    "ChestDistance": "ChestDistance",
+    "Clear Ticks": "Clear Ticks",
+    "Click Delay": "Click Delay",
+    "Color": "Color",
+    "Command": "Command",
+    "Count": "Count",
+    "Count Totem": "Count Totem",
+    "CritMode": "CritMode",
+    "Durability": "Durability",
+    "ArmorHud": "ArmorHud",
+    "Icon": "Icon",
+    "Crystal Range": "Crystal Range",
+    "CustomFog": "CustomFog",
+    "CustomSaturation": "CustomSaturation",
+    "CustomTime": "CustomTime",
+    "Delay": "Delay",
+    "Depth": "Depth",
+    "Disorientation": "Disorientation",
+    "Distance": "Distance",
+    "DivineAura": "DivineAura",
+    "Duration": "Duration",
+    "DushiSpeed": "DushiSpeed",
+    "Elements": "Elements",
+    "EnableSounds": "EnableSounds",
+    "ExplosiveThing": "ExplosiveThing",
+    "ExplosiveTrap": "ExplosiveTrap",
+    "Fade Duration": "Fade Duration",
+    "Fall Distance": "Fall Distance",
+    "FallDistance": "FallDistance",
+    "Fill": "Fill",
+    "FireworkBind": "FireworkBind",
+    "FireworkDelay": "FireworkDelay",
+    "First Slot": "First Slot",
+    "FogEnd": "FogEnd",
+    "FogStart": "FogStart",
+    "Fov": "Fov",
+    "Frequency": "Frequency",
+    "GUI Timeout": "GUI Timeout",
+    "Gamma": "Gamma",
+    "GlowEffect": "GlowEffect",
+    "Gravity": "Gravity",
+    "Green": "Green",
+    "HandsFov": "HandsFov",
+    "HandsFovValue": "HandsFovValue",
+    "HeadPulse": "HeadPulse",
+    "Health": "Health",
+    "HitMarker": "HitMarker",
+    "Hold Ticks": "Hold Ticks",
+    "Horizontal": "Horizontal",
+    "HorizontalSpeed": "HorizontalSpeed",
+    "HudScale": "HudScale",
+    "IgnoreUsingItem": "IgnoreUsingItem",
+    "Intensity": "Intensity",
+    "InvDistance": "InvDistance",
+    "InventoryFirework": "InventoryFirework",
+    "InventorySwap": "InventorySwap",
+    "Jump": "Jump",
+    "Layer": "Layer",
+    "LeftPosX": "LeftPosX",
+    "Lifetime": "Lifetime",
+    "LineWidth": "LineWidth",
+    "MarkerSize": "MarkerSize",
+    "Matrix Flags": "Matrix Flags",
+    "Matrix Speed": "Matrix Speed",
+    "Matrix Ticks": "Matrix Ticks",
+    "MatrixNew Bypass": "MatrixNew Bypass",
+    "MatrixNew Speed": "MatrixNew Speed",
+    "MaxPoints": "MaxPoints",
+    "MaxVisible": "MaxVisible",
+    "Mode": "Mode",
+    "Modes": "Modes",
+    "ModuleToggles": "ModuleToggles",
+    "MovementCorrection": "MovementCorrection",
+    "NoMoveDuringActions": "NoMoveDuringActions",
+    "NoMoveWhenUse": "NoMoveWhenUse",
+    "NoSprint": "NoSprint",
+    "NotifyMissing": "NotifyMissing",
+    "OnlyBreaking": "OnlyBreaking",
+    "OnlyCrits": "OnlyCrits",
+    "OnlyOffhand": "OnlyOffhand",
+    "OnlyUsing": "OnlyUsing",
+    "Options": "Options",
+    "Outline": "Outline",
+    "OvershootBrake": "OvershootBrake",
+    "Overtake": "Overtake",
+    "Persistence": "Persistence",
+    "Place Delay": "Place Delay",
+    "PlaceDelay": "PlaceDelay",
+    "PosY": "PosY",
+    "PosZ": "PosZ",
+    "Power": "Power",
+    "PredictTicks": "PredictTicks",
+    "Projectiles": "Projectiles",
+    "Pulse": "Pulse",
+    "Radius": "Radius",
+    "RandomColor": "RandomColor",
+    "Range": "Range",
+    "Red": "Red",
+    "RenderInWatermark": "RenderInWatermark",
+    "RightPosX": "RightPosX",
+    "Rotate": "Rotate",
+    "RotationMode": "RotationMode",
+    "RotationSpeed": "RotationSpeed",
+    "Safe Walk": "Safe Walk",
+    "Saturation": "Saturation",
+    "Scale": "Scale",
+    "Second Slot": "Second Slot",
+    "SecondHand": "SecondHand",
+    "Self Only": "Self Only",
+    "ShakePower": "ShakePower",
+    "Show Counter": "Show Counter",
+    "ShowRole": "ShowRole",
+    "ShowUid": "ShowUid",
+    "ShowUsername": "ShowUsername",
+    "Silent Rotation": "Silent Rotation",
+    "SilentRotation": "SilentRotation",
+    "Size": "Size",
+    "Sloth2AdaptiveLag": "Sloth2AdaptiveLag",
+    "Sloth2AimSpeed": "Sloth2AimSpeed",
+    "Sloth2Drift": "Sloth2Drift",
+    "Sloth2FeintChance": "Sloth2FeintChance",
+    "Sloth2FeintPitch": "Sloth2FeintPitch",
+    "Sloth2Multipoint": "Sloth2Multipoint",
+    "Sloth2ParkPitch": "Sloth2ParkPitch",
+    "Sloth2ParkYaw": "Sloth2ParkYaw",
+    "Sloth2Reaction": "Sloth2Reaction",
+    "Sloth2ReturnSpeed": "Sloth2ReturnSpeed",
+    "Sloth2Speed": "Sloth2Speed",
+    "Sloth2TrackDelay": "Sloth2TrackDelay",
+    "Sneak": "Sneak",
+    "Snowball": "Snowball",
+    "Sounds": "Sounds",
+    "Speed": "Speed",
+    "SpeedByAngle": "SpeedByAngle",
+    "SpeedXZ": "SpeedXZ",
+    "SpeedY": "SpeedY",
+    "SpookyJumpRandomness": "SpookyJumpRandomness",
+    "SpookySpeed": "SpookySpeed",
+    "SprintResetTicks": "SprintResetTicks",
+    "StartDelay": "StartDelay",
+    "Stay Y": "Stay Y",
+    "StopWhileDragging": "StopWhileDragging",
+    "Strength": "Strength",
+    "Stun": "Stun",
+    "Style": "Style",
+    "Swap Back": "Swap Back",
+    "Swap Back Delay": "Swap Back Delay",
+    "SwapBind": "SwapBind",
+    "SwapDelay": "SwapDelay",
+    "SwitchBack": "SwitchBack",
+    "TakeoffLift": "TakeoffLift",
+    "Target": "Target",
+    "TargetSort": "TargetSort",
+    "Targets": "Targets",
+    "TextSize": "TextSize",
+    "ThroughWalls": "ThroughWalls",
+    "Time": "Time",
+    "TimerBypass": "TimerBypass",
+    "TimerRatio": "TimerRatio",
+    "TimerTicks": "TimerTicks",
+    "Tower": "Tower",
+    "TrackedBlocks": "TrackedBlocks",
+    "Trap": "Trap",
+    "Triggers": "Triggers",
+    "Types": "Types",
+    "Vertical": "Vertical",
+    "VerticalSpeed": "VerticalSpeed",
+    "Visual Color": "Visual Color",
+    "VisualReverse": "VisualReverse",
+    "Visualize": "Visualize",
+    "Volume": "Volume",
+    "Weapon": "Weapon",
+    "WeaponOnly": "WeaponOnly",
+    "WorldCap": "WorldCap",
+    "WorldRadius": "WorldRadius",
+    "WorldRate": "WorldRate",
+    "Yavka": "Yavka"
+  }
+}

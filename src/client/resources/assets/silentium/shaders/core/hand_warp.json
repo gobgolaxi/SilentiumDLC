@@ -1,0 +1,21 @@
+{
+  "vertex": "silentium:core/hand_warp",
+  "fragment": "silentium:core/hand_warp",
+  "samplers": [
+    { "name": "Sampler0" }
+  ],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "texelSize", "type": "float", "count": 2, "values": [ 0.001, 0.001 ] },
+    { "name": "color", "type": "float", "count": 3, "values": [ 1.0, 1.0, 1.0 ] },
+    { "name": "color2", "type": "float", "count": 3, "values": [ 1.0, 1.0, 1.0 ] },
+    { "name": "time", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "speed", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "scale", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "outline", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "fill", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "alpha", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "nearThreshold", "type": "float", "count": 1, "values": [ 0.35 ] }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "vertex": "silentium:core/round_rect",
+  "fragment": "silentium:core/blur_rect",
+  "samplers": [
+    { "name": "Sampler0" }
+  ],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "ColorModulator", "type": "float", "count": 4, "values": [ 1.0, 1.0, 1.0, 1.0 ] },
+    { "name": "u_Rect", "type": "float", "count": 4, "values": [ 0.0, 0.0, 1.0, 1.0 ] },
+    { "name": "u_Radius", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "u_Softness", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "u_Corners", "type": "float", "count": 4, "values": [ 1.0, 1.0, 1.0, 1.0 ] },
+    { "name": "u_ScreenSize", "type": "float", "count": 2, "values": [ 1.0, 1.0 ] },
+    { "name": "u_BlurRadius", "type": "float", "count": 1, "values": [ 4.0 ] },
+    { "name": "u_BlurQuality", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "u_CornerPower", "type": "float", "count": 1, "values": [ 2.0 ] },
+    { "name": "u_RefractionStrength", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "u_ChromaticAberration", "type": "float", "count": 1, "values": [ 0.0 ] }
+  ]
+}
